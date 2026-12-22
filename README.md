@@ -1,6 +1,7 @@
 # PYBYMHD Extractor
 
 Aplikasi untuk mengubah PDF laporan PYBYMHD menjadi file Excel yang siap diolah.
+
 Developed by: Alfian Adi Pratama & Vindri Natasha Wiloso
 
 ![Tampilan utama aplikasi](gambar_panduan/Home%20Screen.png)

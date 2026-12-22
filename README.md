@@ -120,3 +120,7 @@ Untuk laporan EMS, data yang siap diolah ada di sheet **Clean Data**.
 ---
 
 **Versi:** 1.0
+
+Developed by:
+Alfian Adi Pratama
+Vindri Natasha Wiloso

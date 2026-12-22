@@ -1,5 +1,23 @@
-pybymhd_extractor.ipynb
+# Python-generated files
+__pycache__/
+*.py[oc]
+wheels/
+*.egg-info
 
+# Virtual environments
+.venv
+
+# Notebook & data
+pybymhd_extractor.ipynb
 raw_files/
 converted_files/
 cleaned_files/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Build & installer output
+build/
+dist/
+installer_output/

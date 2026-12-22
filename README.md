@@ -115,9 +115,9 @@ Setiap PDF menghasilkan 3 file:
 | ----------------------------------- | ------------------------------------- |
 | `<nama PDF> - Converted_Rekap.xlsx` | File utama berisi semua sheet         |
 | `<nama PDF> - Converted_Detail.csv` | Data detail dalam format CSV          |
-| `<nama PDF> - Converted_Full.csv`   | Seluruh baris tabel sesuai urutan PDF |
+| `<nama PDF> - Converted_Full.csv`   | Seluruh baris tabel sesuai urutan PDF dalam format CSV |
 
-Untuk laporan EMS, data yang siap diolah ada di sheet **Clean Data**.
+Untuk laporan EMS, data yang siap diolah berada di sheet **Clean Data**.
 
 ---
 
